@@ -1,5 +1,7 @@
 name: Build Shelter test app
 on:
+  push:
+    branches: [master, main]
   workflow_dispatch:
 jobs:
   build:
